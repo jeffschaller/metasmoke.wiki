@@ -33,7 +33,10 @@ Ubuntu:
 2. sudo apt install ruby-dev
 3. sudo gem install rails
 4. sudo apt install ruby-bundler ## for "bundle ..."
--- this started going poorly. Starting over with https://ubuntu.com/server/docs/how-to-install-and-configure-ruby-on-rails
+-- this started going poorly. 
+Starting over with https://ubuntu.com/server/docs/how-to-install-and-configure-ruby-on-rails
+
+1. sudo apt install rails ## 0 upgraded, 494 newly installed, 0 to remove and 1 not upgraded.
 
 Guides: https://guides.rubyonrails.org/
 
