@@ -32,7 +32,7 @@ Ubuntu:
 1. sudo apt install ruby
 2. sudo apt install ruby-dev
 3. sudo gem install rails
-
+4. sudo apt install ruby-bundler ## for "bundle ..."
 
 Guides: https://guides.rubyonrails.org/
 
