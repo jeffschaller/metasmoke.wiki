@@ -25,7 +25,14 @@ The chief accomplishment of Rails was to unite and cultivate a strong tribe arou
 [Value integrated systems](https://rubyonrails.org/doctrine#integrated-systems)
 [Progress over stability](https://rubyonrails.org/doctrine#progress-over-stability)
 [Push up a big tent](https://rubyonrails.org/doctrine#big-tent)
+
 Getting started: https://guides.rubyonrails.org/getting_started.html
+
+Ubuntu:
+1. sudo apt install ruby
+2. sudo apt install ruby-dev
+3. sudo gem install rails
+
 
 Guides: https://guides.rubyonrails.org/
 
