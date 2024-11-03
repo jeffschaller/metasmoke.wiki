@@ -63,3 +63,25 @@ Fixed that, then:
 
 Ran: `cp ../../metasmoke/Gemfile .`
 
+... then:
+
+```
+ > [16/21] RUN bundle update --bundler:
+2.140 This Bundle hasn't been installed yet. Run `bundle install` to update and
+2.140 install the bundled gems.
+```
+
+Added a "bundle install" above that line; kept the one below it.
+
+Then:
+```
+...
+ => ERROR [19/22] RUN ./createdb                                                                                                                       2.8s
+------
+ > [19/22] RUN ./createdb:
+1.656 /bin/sh: 1: ./createdb: not found
+------
+Dockerfile:51
+```
+
+Copied the createdb file in.
