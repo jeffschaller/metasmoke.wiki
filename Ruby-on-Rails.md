@@ -1,6 +1,6 @@
 [Intro](Ruby-on-Rails-intro)
 
-link to Ubuntu installation
+[Ubuntu installation](Ruby-on-Rails-‐-Ubuntu-installation)
 
 [Guides](Ruby-on-Rails-guides)
 
