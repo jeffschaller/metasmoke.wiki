@@ -71,6 +71,26 @@ rails -v
 # Rails 8.0.0.rc2
 
 
+## skipping the above; trying metasmoke's included Dockerfile:
+
+```
+docker build -t metasmoke-local .
+docker run --rm -it -p5000:5000 -p8080:8080 --name metasmoke metasmoke:latest
+...
+ > [15/21] RUN gem install bundler:
+67.21 ERROR:  Error installing bundler:
+67.21   The last version of bundler (>= 0) to support your Ruby & RubyGems was 2.4.22. Try installing it with `gem install bundler -v 2.4.22`
+67.21   bundler requires Ruby version >= 3.0.0. The current ruby version is 2.7.8.225.
+```
+
+Fixed that, then:
+```
+ > [16/21] RUN bundle update --bundler:
+2.025 Could not locate Gemfile
+```
+
+Ran: `cp ../../metasmoke/Gemfile .`
+
 
 Guides: https://guides.rubyonrails.org/
 
