@@ -85,3 +85,5 @@ Dockerfile:51
 ```
 
 Copied the createdb file in.
+
+Could remove the second "RUN gem bundle install", I think -- redundant.
