@@ -87,3 +87,12 @@ Dockerfile:51
 Copied the createdb file in.
 
 Could remove the second "RUN gem bundle install", I think -- redundant.
+
+
+***
+```
+docker build -t metasmoke-local -f Dockerfile.jeff .
+ > [18/21] RUN ./createdb:
+1.479 ./createdb: No files matching import/*.rdb.gz
+
+```
