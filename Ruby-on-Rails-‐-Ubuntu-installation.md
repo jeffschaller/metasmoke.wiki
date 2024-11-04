@@ -101,3 +101,5 @@ docker build -t metasmoke-local -f Dockerfile.jeff .
 rmdir import
 docker build -t metasmoke-local -f Dockerfile.jeff .
 ```
+
+SUCCESS FINALLY
