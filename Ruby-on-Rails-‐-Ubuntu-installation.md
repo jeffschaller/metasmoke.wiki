@@ -96,3 +96,8 @@ docker build -t metasmoke-local -f Dockerfile.jeff .
 1.479 ./createdb: No files matching import/*.rdb.gz
 
 ```
+
+```
+rmdir import
+docker build -t metasmoke-local -f Dockerfile.jeff .
+```
