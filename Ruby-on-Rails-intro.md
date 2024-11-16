@@ -1,4 +1,4 @@
-https://rubyonrails.org/
+Bits and pieces extracted from https://rubyonrails.org/
 
 Active Records make modeling easy.
 Databases come to life with business logic encapsulated in rich objects. Modeling associations between tables, providing callbacks when saved, encrypting sensitive data seamlessly, and expressing SQL queries beautifully.
